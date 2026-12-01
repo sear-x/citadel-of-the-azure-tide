@@ -2,7 +2,9 @@
 
 An interactive, self-contained WebGL 2 voxel artwork depicting a terraced Mediterranean cliffside harbor sanctuary and celestial lighthouse rising straight from an endless azure sea — built in a single zero-dependency HTML file.
 
-![Interactive WebGL 2 Voxel Artwork](https://img.shields.io/badge/WebGL2-Zero%20Dependencies-2b62c4) ![Single HTML File](https://img.shields.io/badge/Format-Standalone%20HTML-e56b46)
+**[Launch Live Preview](https://sear-x.github.io/citadel-of-the-azure-tide/)**
+
+> *Visual preview placeholder:* add `docs/preview.png` (recommended `1280×720` capture at dawn/sunset with the lighthouse beam active) and embed it here.
 
 ## Highlights
 
@@ -15,7 +17,7 @@ An interactive, self-contained WebGL 2 voxel artwork depicting a terraced Medite
 ## Live Playable Version
 
 Play the artwork directly in any WebGL 2 desktop or mobile browser at:
-**[https://ashmit0014.github.io/citadel-of-the-azure-tide/](https://ashmit0014.github.io/citadel-of-the-azure-tide/)**
+**[https://sear-x.github.io/citadel-of-the-azure-tide/](https://sear-x.github.io/citadel-of-the-azure-tide/)**
 
 ## Opening & Playing Locally
 
